@@ -1,1 +1,1 @@
-# Welcome to the Chrome Color Changer’s wiki!
+# Welcome to the Chrome Color Changer wiki!
