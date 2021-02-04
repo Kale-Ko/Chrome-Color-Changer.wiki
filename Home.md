@@ -1,5 +1,7 @@
 # Welcome to the Chrome Color Changer wiki!
 
+## Installing
+
 ## Popup
 There are two things you will see on the popup, a settigns button which will take you to the settings page and a "Disable on this site" button which will toggle wether the extension will effect the current page.
 
