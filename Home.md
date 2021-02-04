@@ -7,4 +7,4 @@ To install the extension download the source code and extract it anywhere, then 
 There are two things you will see on the popup, a settings button that will take you to the settings page and a "Disable on this site" button which will toggle whether the extension will affect the current page.
 
 ## Settings Page
-On the settings page, you will see 5 settings, the background color, whether it is enabled, the text color, whether it is enabled, and the unallowed domains. There is also a button to save the current settings and one to reset the settings to defaults
+On the settings page, you will see 5 settings, the background color, whether it is enabled, the text color, whether it is enabled, and the unallowed domains. There is also a button to save the current settings and one to reset the settings to defaults.
