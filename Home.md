@@ -1,7 +1,7 @@
 # Welcome to the Chrome Color Changer wiki!
 
 ## Instalation
-To install the extension download the source code and extract it anywhere, then go to chrome://extensions/ and click the developer mode switch in the top right. Then click load unpacked in the top left and select the folder you unzipped the files into. Then you are done!
+To install the extension download the source code and extract it anywhere, then go to `chrome://extensions/` and click the developer mode switch in the top right. Then click load unpacked in the top left and select the folder you unzipped the files into. Then you are done!
 
 ## Popup
 There are two things you will see on the popup, a settings button that will take you to the settings page and a "Disable on this site" button which will toggle whether the extension will affect the current page.
